@@ -16,7 +16,8 @@ jobs:
         
       - name: Update Snowflake IPs
         env:
-          SNOWFLAKE_RUN: ${{ secrets.SNOWFLAKE_RUN }}
+          IPV4_IP: ${{ secrets.IPV4_IP }}
+          IPV6_IP: ${{ secrets.IPV6_IP }}
         run: bash snowflake.sh
 
       - name: Commit and push changes
