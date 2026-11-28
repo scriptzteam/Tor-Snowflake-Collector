@@ -14,9 +14,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         
-      - name: Generate
-        run: |
-          bash snowflake.sh
+      - name: Update Snowflake IPs
+        env:
+          SNOWFLAKE_RUN: ${{ secrets.SNOWFLAKE_RUN }}
+        run: bash snowflake.sh
 
       - name: Commit and push changes
         run: |
