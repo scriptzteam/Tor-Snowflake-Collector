@@ -1,14 +1,17 @@
 #!/usr/bin/env bash
 set -euo pipefail
 export LC_ALL=C
-SCRIPT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
-# CONFIGURATION
-: "${IPV4_IP:?Missing IPV4 environment variable}"
-: "${IPV6_IP:?Missing IPV6 environment variable}"
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+
+: "${IPV4_IP:?Missing IPV4_IP secret}"
+: "${IPV6_IP:?Missing IPV6_IP secret}"
+
 SOURCE_BASE_URL="http://${IPV4_IP}"
 SOURCES=("ips.txt" "ipv4.txt" "ipv6.txt")
 MY_IPS=("$IPV4_IP" "$IPV6_IP")
 OUTPUT_DIR="${1:-$SCRIPT_DIR}"
+
 for dependency in curl awk jq sort comm flock; do
   command -v "$dependency" >/dev/null || { echo "Missing dependency: $dependency" >&2; exit 1; }
 done
