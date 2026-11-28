@@ -6,7 +6,7 @@ SCRIPT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 # CONFIGURATION
 : "${IPV4_IP:?Missing IPV4 environment variable}"
 : "${IPV6_IP:?Missing IPV6 environment variable}"
-SOURCE_BASE_URL="${SOURCE_BASE_URL:-http://${IPV4_IP}}"
+SOURCE_BASE_URL="http://${IPV4_IP}"
 SOURCES=("ips.txt" "ipv4.txt" "ipv6.txt")
 MY_IPS=("$IPV4_IP" "$IPV6_IP")
 OUTPUT_DIR="${1:-$SCRIPT_DIR}"
