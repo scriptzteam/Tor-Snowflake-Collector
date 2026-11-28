@@ -172,8 +172,7 @@ cat > "$WORK/README.md" <<MD
 📅 [Daily history](STATS.md)
 
 Unique, sorted peer IPs collected from the configured feeds. Lists accumulate
-across updates, and configured server IPs are excluded. These are observed
-addresses; STUN/DTLS alone does not verify a Snowflake role.
+across updates.
 MD
 cat > "$WORK/STATS.md" <<MD
 # 📊 Snowflake IP statistics
