@@ -26,7 +26,7 @@ jobs:
           git config --local user.name "scriptzteam"
           
           # Stage all generated IP lists, compressed JSON archive, README, and the cache file
-          git add -f *.md *.txt
+          git add -f *.md *.txt stats.json
           
           if ! git diff --cached --quiet; then
             echo "Changes detected, committing..."
