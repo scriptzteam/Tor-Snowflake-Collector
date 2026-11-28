@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "days": {
+    "2026-11-28": {
+      "added_v4": 9,
+      "added_v6": 6,
+      "removed": 0,
+      "updates": 1,
+      "total_v4": 35653,
+      "total_v6": 8452
+    }
+  },
+  "updated_at": "2026-11-28 10:27:18 UTC",
+  "total_v4": 35653,
+  "total_v6": 8452,
+  "total": 44105
+}
