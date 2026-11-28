@@ -1,0 +1,35 @@
+name: Update Tor Snowflake Data
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'  # Run every 30 minutes
+  workflow_dispatch:        # Allow manual trigger from GitHub Actions tab
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        
+      - name: Generate
+        run: |
+          bash snowflake.sh
+
+      - name: Commit and push changes
+        run: |
+          git config --local user.email "scriptzteam@gmail.com"
+          git config --local user.name "scriptzteam"
+          
+          # Stage all generated IP lists, compressed JSON archive, README, and the cache file
+          git add -f *.md *.txt
+          
+          if ! git diff --cached --quiet; then
+            echo "Changes detected, committing..."
+            git commit -m "Update Tor Snowflake IP lists, stats."
+            git push
+          else
+            echo "No changes to commit (Data not modified)"
+          fi
