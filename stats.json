@@ -2,16 +2,16 @@
   "schema": 1,
   "days": {
     "2026-11-28": {
-      "added_v4": 832,
+      "added_v4": 1450,
       "added_v6": 17,
       "removed": 0,
-      "updates": 9,
-      "total_v4": 36476,
+      "updates": 10,
+      "total_v4": 37094,
       "total_v6": 8463
     }
   },
-  "updated_at": "2026-11-28 13:43:56 UTC",
-  "total_v4": 36476,
+  "updated_at": "2026-11-28 16:06:59 UTC",
+  "total_v4": 37094,
   "total_v6": 8463,
-  "total": 44939
+  "total": 45557
 }
