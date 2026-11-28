@@ -1,8 +1,8 @@
 # 📊 Snowflake IP statistics
 
-**Last successful update:** 2026-11-28 10:28:11 UTC
+**Last successful update:** 2026-11-28 10:28:36 UTC
 
-**IPv4:** 35653 · **IPv6:** 8452 · **Combined:** 44105
+**IPv4:** 35657 · **IPv6:** 8459 · **Combined:** 44116
 
 ## Daily additions
 
@@ -12,4 +12,4 @@ Removed addresses are explicit exclusions, not peers missing from a later feed.
 
 | Date (UTC) | New IPv4 | New IPv6 | New total | Total IPv4 | Total IPv6 | Total IPs | Removed |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-11-28 | +9 | +6 | **+15** | 35653 | 8452 | **44105** | 0 |
+| 2026-11-28 | +13 | +13 | **+26** | 35657 | 8459 | **44116** | 0 |
