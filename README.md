@@ -1,12 +1,12 @@
 # ❄️ Snowflake IP Collector
 
-**Last successful update:** 2026-11-28 23:54:39 UTC
+**Last successful update:** 2026-11-29 07:00:01 UTC
 
 | Address family | Collected IPs | Added today | Download |
 | :--- | ---: | ---: | :--- |
-| IPv4 | **39023** | +3379 | [snowflake_v4.txt](snowflake_v4.txt) |
-| IPv6 | **8463** | +17 | [snowflake_v6.txt](snowflake_v6.txt) |
-| **Total** | **47486** | **+3396** | |
+| IPv4 | **40441** | +1418 | [snowflake_v4.txt](snowflake_v4.txt) |
+| IPv6 | **8463** | +0 | [snowflake_v6.txt](snowflake_v6.txt) |
+| **Total** | **48904** | **+1418** | |
 
 📅 [Daily history](STATS.md)
 
