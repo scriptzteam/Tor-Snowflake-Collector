@@ -40,10 +40,18 @@
       "updates": 4,
       "total_v4": 53527,
       "total_v6": 21214
+    },
+    "2026-12-03": {
+      "added_v4": 1381,
+      "added_v6": 984,
+      "removed": 0,
+      "updates": 1,
+      "total_v4": 54908,
+      "total_v6": 22198
     }
   },
-  "updated_at": "2026-12-02 18:00:43 UTC",
-  "total_v4": 53527,
-  "total_v6": 21214,
-  "total": 74741
+  "updated_at": "2026-12-03 04:49:00 UTC",
+  "total_v4": 54908,
+  "total_v6": 22198,
+  "total": 77106
 }
