@@ -50,16 +50,16 @@
       "total_v6": 23187
     },
     "2026-12-04": {
-      "added_v4": 1834,
-      "added_v6": 1169,
+      "added_v4": 2835,
+      "added_v6": 1797,
       "removed": 0,
-      "updates": 2,
-      "total_v4": 58249,
-      "total_v6": 24356
+      "updates": 3,
+      "total_v4": 59250,
+      "total_v6": 24984
     }
   },
-  "updated_at": "2026-12-04 07:08:46 UTC",
-  "total_v4": 58249,
-  "total_v6": 24356,
-  "total": 82605
+  "updated_at": "2026-12-04 14:39:37 UTC",
+  "total_v4": 59250,
+  "total_v6": 24984,
+  "total": 84234
 }
