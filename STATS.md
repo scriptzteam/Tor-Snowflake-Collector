@@ -1,8 +1,8 @@
 # 📊 Snowflake IP statistics
 
-**Last successful update:** 2026-12-04 22:26:21 UTC
+**Last successful update:** 2026-12-05 03:47:32 UTC
 
-**IPv4:** 60320 · **IPv6:** 25782 · **Combined:** 86102
+**IPv4:** 60960 · **IPv6:** 26244 · **Combined:** 87204
 
 ## Daily additions
 
@@ -12,6 +12,7 @@ Removed addresses are explicit exclusions, not peers missing from a later feed.
 
 | Date (UTC) | New IPv4 | New IPv6 | New total | Total IPv4 | Total IPv6 | Total IPs | Removed |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2026-12-05 | +640 | +462 | **+1102** | 60960 | 26244 | **87204** | 0 |
 | 2026-12-04 | +3905 | +2595 | **+6500** | 60320 | 25782 | **86102** | 0 |
 | 2026-12-03 | +2888 | +1973 | **+4861** | 56415 | 23187 | **79602** | 0 |
 | 2026-12-02 | +3209 | +2211 | **+5420** | 53527 | 21214 | **74741** | 0 |
