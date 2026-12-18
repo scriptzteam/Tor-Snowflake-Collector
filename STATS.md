@@ -1,6 +1,6 @@
 # 📊 Snowflake IP statistics
 
-**Last successful update:** 2026-12-18 18:19:47 UTC
+**Last successful update:** 2026-12-18 22:21:35 UTC
 
 **IPv4:** 97675 · **IPv6:** 52037 · **Combined:** 149712
 
