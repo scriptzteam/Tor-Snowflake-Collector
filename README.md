@@ -1,6 +1,6 @@
 # ❄️ Snowflake IP Collector
 
-**Last successful update:** 2026-12-19 07:25:50 UTC
+**Last successful update:** 2026-12-19 07:42:04 UTC
 
 | Address family | Collected IPs | Added today | Download |
 | :--- | ---: | ---: | :--- |
