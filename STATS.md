@@ -1,8 +1,8 @@
 # 📊 Snowflake IP statistics
 
-**Last successful update:** 2026-12-22 14:31:32 UTC
+**Last successful update:** 2026-12-22 20:45:48 UTC
 
-**IPv4:** 102603 · **IPv6:** 54219 · **Combined:** 156822
+**IPv4:** 103169 · **IPv6:** 54219 · **Combined:** 157388
 
 ## Daily additions
 
@@ -12,7 +12,7 @@ Removed addresses are explicit exclusions, not peers missing from a later feed.
 
 | Date (UTC) | New IPv4 | New IPv6 | New total | Total IPv4 | Total IPv6 | Total IPs | Removed |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-22 | +1204 | +0 | **+1204** | 102603 | 54219 | **156822** | 0 |
+| 2026-12-22 | +1770 | +0 | **+1770** | 103169 | 54219 | **157388** | 0 |
 | 2026-12-21 | +616 | +0 | **+616** | 101399 | 54219 | **155618** | 0 |
 | 2026-12-20 | +125 | +90 | **+215** | 100783 | 54219 | **155002** | 0 |
 | 2026-12-19 | +2983 | +2092 | **+5075** | 100658 | 54129 | **154787** | 0 |
