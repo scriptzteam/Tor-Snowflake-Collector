@@ -2,7 +2,7 @@ name: Update Tor Snowflake Data
 
 on:
   schedule:
-    - cron: '*/30 * * * *'  # Run every 30 minutes
+    - cron: '7,37 * * * *'
   workflow_dispatch:        # Allow manual trigger from GitHub Actions tab
 
 jobs:
