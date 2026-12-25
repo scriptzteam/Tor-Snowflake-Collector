@@ -210,16 +210,16 @@
       "total_v6": 54219
     },
     "2026-12-25": {
-      "added_v4": 311,
+      "added_v4": 651,
       "added_v6": 0,
       "removed": 0,
-      "updates": 1,
-      "total_v4": 107572,
+      "updates": 2,
+      "total_v4": 107912,
       "total_v6": 54219
     }
   },
-  "updated_at": "2026-12-25 01:40:50 UTC",
-  "total_v4": 107572,
+  "updated_at": "2026-12-25 06:33:34 UTC",
+  "total_v4": 107912,
   "total_v6": 54219,
-  "total": 161791
+  "total": 162131
 }
