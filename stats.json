@@ -232,10 +232,18 @@
       "updates": 4,
       "total_v4": 113032,
       "total_v6": 54221
+    },
+    "2026-12-28": {
+      "added_v4": 316,
+      "added_v6": 0,
+      "removed": 0,
+      "updates": 1,
+      "total_v4": 113348,
+      "total_v6": 54221
     }
   },
-  "updated_at": "2026-12-27 21:22:33 UTC",
-  "total_v4": 113032,
+  "updated_at": "2026-12-28 01:35:40 UTC",
+  "total_v4": 113348,
   "total_v6": 54221,
-  "total": 167253
+  "total": 167569
 }
