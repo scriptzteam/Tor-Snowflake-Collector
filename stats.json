@@ -256,10 +256,18 @@
       "updates": 4,
       "total_v4": 118952,
       "total_v6": 54221
+    },
+    "2026-12-31": {
+      "added_v4": 344,
+      "added_v6": 0,
+      "removed": 0,
+      "updates": 1,
+      "total_v4": 119296,
+      "total_v6": 54221
     }
   },
-  "updated_at": "2026-12-30 21:37:59 UTC",
-  "total_v4": 118952,
+  "updated_at": "2026-12-31 02:27:28 UTC",
+  "total_v4": 119296,
   "total_v6": 54221,
-  "total": 173173
+  "total": 173517
 }
