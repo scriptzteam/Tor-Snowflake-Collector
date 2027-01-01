@@ -266,16 +266,16 @@
       "total_v6": 54223
     },
     "2027-01-01": {
-      "added_v4": 897,
+      "added_v4": 1503,
       "added_v6": 1,
       "removed": 0,
-      "updates": 2,
-      "total_v4": 121786,
+      "updates": 3,
+      "total_v4": 122392,
       "total_v6": 54224
     }
   },
-  "updated_at": "2027-01-01 12:35:33 UTC",
-  "total_v4": 121786,
+  "updated_at": "2027-01-01 20:26:55 UTC",
+  "total_v4": 122392,
   "total_v6": 54224,
-  "total": 176010
+  "total": 176616
 }
