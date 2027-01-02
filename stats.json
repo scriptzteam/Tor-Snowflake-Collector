@@ -272,10 +272,18 @@
       "updates": 3,
       "total_v4": 122392,
       "total_v6": 54224
+    },
+    "2027-01-02": {
+      "added_v4": 342,
+      "added_v6": 0,
+      "removed": 0,
+      "updates": 1,
+      "total_v4": 122734,
+      "total_v6": 54224
     }
   },
-  "updated_at": "2027-01-01 20:26:55 UTC",
-  "total_v4": 122392,
+  "updated_at": "2027-01-02 01:32:42 UTC",
+  "total_v4": 122734,
   "total_v6": 54224,
-  "total": 176616
+  "total": 176958
 }
